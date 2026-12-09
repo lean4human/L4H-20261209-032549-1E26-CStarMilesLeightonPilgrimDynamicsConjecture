@@ -9,5 +9,33 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-032549-1E26-CStarMilesLeightonPilgrimDynamicsConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $A$ be a nonzero unital commutative complex $C^*$-algebra, let $n\\ge 2$ be an integer, and let $a_1,\\ldots,a_n\\in A$. Form the monic polynomial of exact degree $n$\n$$\nP(z)=\\prod_{j=1}^{n}(z-a_j).\n$$\nSuppose that $P(0)=0$ and $P'(0)=1_A$. Does there always exist a single critical point $w\\in A$ satisfying both conditions below?\n$$\n\\frac{\\|P(w)\\|}{\\|w\\|}\\le 1,\\qquad\nP^{\\circ m}(w)\\longrightarrow 0\\quad (m\\to\\infty).\n$$",
+          "title": "C*-algebraic Miles–Leighton–Pilgrim Dynamics Conjecture (Krishna, Conjecture 2.7)",
+          "value": "The claim asks whether a normalized split polynomial over a commutative C*-algebra has a critical point whose norm ratio is at most one and whose iterates approach the fixed point at zero. For algebras of continuous functions this requires a continuous choice of a critical point across the scalar fibers."
+        },
+        "zh": {
+          "statement": "设 $A$ 为非零有单位元的交换复 $C^*$-代数，$n\\ge 2$ 为整数，且 $a_1,\\ldots,a_n\\in A$。取精确次数为 $n$ 的首一多项式\n$$\nP(z)=\\prod_{j=1}^{n}(z-a_j).\n$$\n若 $P(0)=0$ 且 $P'(0)=1_A$，是否总存在同一个临界点 $w\\in A$，同时满足下列两个条件？\n$$\n\\frac{\\|P(w)\\|}{\\|w\\|}\\le 1,\\qquad\nP^{\\circ m}(w)\\longrightarrow 0\\quad (m\\to\\infty).\n$$",
+          "title": "C*-代数的 Miles–Leighton–Pilgrim 动力学猜想（Krishna 猜想 2.7）",
+          "value": "本题问交换 C*-代数上的归一化分裂多项式是否存在一个范数比值至多为一、且迭代趋于不动点零的临界点。若代数由连续函数组成，这要求在各个复数纤维上连续选取临界点。"
+        }
+      },
+      "source": {
+        "authors": [
+          "K. Mahesh Krishna"
+        ],
+        "locator": "arXiv:2206.08154v1, §2, printed and PDF p. 6, Conjecture 2.7. The derivative is defined in §2, p. 4.",
+        "path": "README.md",
+        "prior_credit": "Hayley Miles-Leighton and Kevin M. Pilgrim posed the scalar dynamics conjecture in their 2012 paper as cited and restated by Krishna in Conjecture 1.6 and reference [19]. Krishna also attributes the scalar cases of degrees two and three to them. Krishna formulated the commutative C*-algebraic extension in Conjecture 2.7.",
+        "revision": "d74922343329cd82c128728a86318a5e32eb73dd",
+        "sha256": "99eb44425f07717bb9340275e410afbcd9b73896e356da5b2d21fba6fef853ac"
+      },
+      "state": "preparing",
+      "target_digest": "a6f8813e190a768bd9c74bc47196b502c0d4e56bb26590c9f40d4ad002bcb391"
+    }
+  }
 }
